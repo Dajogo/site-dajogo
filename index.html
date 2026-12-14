@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dajogo: organize seu grupo, marque seus jogos e jogue com quem você gosta.">
+  <meta name="description" content="Dajogo conecta pessoas que querem jogar e espaços que fazem o esporte acontecer. Conheça o app e o Dajogo Quadras.">
   <meta name="theme-color" content="#72b82a">
   <title>Dajogo — Seu jogo, nossa paixão</title>
   <link rel="icon" type="image/png" href="img/favicon.png">
@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="css/pages.css">
   <script src="js/waitlist.js" defer></script>
 </head>
-<body>
+<body class="landing-home">
   <header class="template-header">
     <div class="header-mosaic" aria-label="Momentos Dajogo">
       <picture><source media="(max-width: 560px)" srcset="img/img-21-01-mobile.jpg"><img src="img/img-21-01.jpg" alt="Amigos reunidos para jogar"></picture>
@@ -32,10 +32,13 @@
   <main id="top">
     <section class="hero section-wrap">
       <div class="hero-copy">
-        <p class="eyebrow">Estamos chegando!</p>
-        <h1>Pode acreditar!</h1>
-        <p class="hero-text">Agora quando você quiser jogar é só abrir o dajogo e encontrar jogos em segundos. Se não houver jogos, você pode criar seu próprio e chamar amigos, vamos ajudar a dar jogo convocando usuários da mesma cidade.</p>
-        <a class="button button-primary" href="services.html">Veja como funciona <span aria-hidden="true">↗</span></a>
+        <p class="eyebrow">O esporte acontece aqui</p>
+        <h1>Mais encontros.<br>Mais jogo.</h1>
+        <p class="hero-text">O Dajogo aproxima quem quer jogar de quem faz o jogo acontecer. Escolha seu caminho e venha fazer parte.</p>
+        <div class="audience-actions" aria-label="Escolha seu caminho">
+          <a class="audience-choice audience-player" href="#download"><span class="choice-kicker">PARA JOGADORES</span><strong>Quero jogar</strong><span>Conheça o app e entre na lista de espera.</span><span class="choice-link">Quero saber mais <span aria-hidden="true">↗</span></span></a>
+          <a class="audience-choice audience-court" href="https://dajogo-djq-beta.pages.dev/"><span class="choice-kicker">PARA QUADRAS</span><strong>Sou dono de quadra</strong><span>Conheça o Dajogo Quadras e acesse o webapp.</span><span class="choice-link">Acessar DJQ <span aria-hidden="true">↗</span></span><span class="choice-badge">Em fase de testes</span></a>
+        </div>
         <p class="microcopy">Dajogo. Seu jogo, nossa paixão.</p>
       </div>
       <div class="hero-art" aria-label="Pessoas jogando juntas">
@@ -60,7 +63,7 @@
         <div class="waitlist-intro"><p class="eyebrow">Lista de espera</p><h2>Quer ser avisado quando o Dajogo estiver disponível?</h2><p>Estamos na fase de testes do MVP e queremos avisar você assim que for possível fazer parte.</p></div>
         <form class="waitlist-form" id="waitlist-form" action="https://docs.google.com/forms/d/e/1FAIpQLSf3uaZRWssizqfK-Rjr1-WYYCblykHY3pZeDlvD4hATRQ03fA/formResponse" method="post" target="waitlist-submit-frame">
           <input type="hidden" name="fvv" value="1">
-          <input type="hidden" name="partialResponse" value="[null,null,\"-8935069297575486631\"]">
+          <input type="hidden" name="partialResponse" value="[null,null,&quot;-8935069297575486631&quot;]">
           <input type="hidden" name="pageHistory" value="0">
           <input type="hidden" name="fbzx" value="-8935069297575486631">
           <input type="hidden" name="submissionTimestamp" value="-1">
